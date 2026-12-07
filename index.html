@@ -271,6 +271,134 @@
   <title>Dhruv Patel</title>
 
   <style>
+    body {
+      --site-background: #fff;
+      --site-card: #fff;
+      --site-text: #202124;
+      --site-muted: #62646a;
+      --site-divider: #e3e3e7;
+      --site-accent: #b509ac;
+      --site-accent-ink: #fff;
+      background: var(--site-background);
+      color: var(--site-text);
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    body.dark {
+      --site-background: #1c1c1d;
+      --site-card: #242427;
+      --site-text: #e8e8e8;
+      --site-muted: #b9b9c1;
+      --site-divider: #424246;
+      --site-accent: #63c6df;
+      --site-accent-ink: #14181a;
+    }
+
+    #navbar-main,
+    #navbar-main .navbar-collapse,
+    #navbar-main .dropdown-menu,
+    body .home-section:nth-of-type(n) {
+      background-color: var(--site-background);
+    }
+
+    #navbar-main {
+      border-bottom: 1px solid var(--site-divider);
+      box-shadow: none;
+    }
+
+    .home-section + .home-section {
+      border-top: 1px solid var(--site-divider);
+    }
+
+    .home-section .card {
+      background: var(--site-card);
+      border: 1px solid var(--site-divider);
+      box-shadow: none;
+    }
+
+    #navbar-main .navbar-brand,
+    #navbar-main .nav-link,
+    #navbar-main .dropdown-item,
+    .home-section :is(h1, h2, h3, h4) {
+      color: var(--site-text);
+    }
+
+    #navbar-main .nav-link.active,
+    #navbar-main .dropdown-item.active {
+      color: var(--site-accent) !important;
+    }
+
+    #navbar-main :is(.navbar-brand, .nav-link, .dropdown-item):is(:hover, :focus-visible),
+    .home-section a[href]:not(.btn),
+    .home-section .card h4 a[href] {
+      color: var(--site-accent);
+    }
+
+    .home-section a[href]:not(.btn):hover {
+      text-decoration: underline;
+    }
+
+    .home-section :is(.article-metadata, .exp-meta, .text-muted) {
+      color: var(--site-muted) !important;
+    }
+
+    .home-section .card .card-text,
+    .home-section .card .card-text p {
+      color: var(--site-text) !important;
+    }
+
+    .home-section :is(.btn-outline-primary, .project-filters .btn.btn-primary) {
+      color: var(--site-accent);
+      border-color: var(--site-divider);
+      background-color: transparent;
+    }
+
+    .home-section :is(.btn-outline-primary, .project-filters .btn.btn-primary):is(:hover, :focus, :active, .active) {
+      color: var(--site-accent-ink);
+      border-color: var(--site-accent);
+      background-color: var(--site-accent) !important;
+    }
+
+    :is(#navbar-main, .home-section) a:focus-visible {
+      outline: 2px solid var(--site-accent);
+      outline-offset: 2px;
+    }
+
+    #navbar-main,
+    .home-section .article-metadata,
+    .home-section .exp-meta {
+      font-size: 15px;
+    }
+
+    .home-section .card h4,
+    #publications .media-body > a {
+      font-size: 17px;
+    }
+
+    .home-section .card .card-text,
+    .home-section .card .card-text p {
+      font-size: 16px !important;
+    }
+
+    .recent-scroll {
+      max-height: 13rem;
+      overflow-y: auto;
+      scrollbar-gutter: stable;
+      scrollbar-color: var(--site-accent) var(--site-background);
+      padding: 0.5rem 0.65rem 0.5rem 0;
+      border-block: 1px solid var(--site-divider);
+    }
+
+    .recent-scroll:focus-visible {
+      outline: 2px solid var(--site-accent);
+      outline-offset: 2px;
+    }
+
+    .recent-scroll li + li {
+      margin-top: 0.35rem;
+    }
+
     .publication-teaser {
       flex: 0 0 auto;
       width: 215px;
@@ -500,7 +628,7 @@
 
       
       
-      <img class="avatar avatar-circle" src="/authors/admin/20220227_170149_Copy.jpg" alt="Dhruv Patel">
+      <img class="avatar avatar-circle" src="/authors/admin/profile-photo.jpg" alt="Dhruv Patel">
       
 
       <div class="portrait-title">
@@ -647,8 +775,9 @@
 
     </div>
 
-    <h1>Recent</h1>
-      <ul>
+    <h1 id="recent-heading">Recent</h1>
+    <div class="recent-scroll" role="region" aria-labelledby="recent-heading" tabindex="0">
+      <ul class="mb-0">
         <li>July 2026 · <a href="#egoverse">EgoVerse</a> was published and presented at Robotics: Science and Systems (RSS 2026).</li>
         <li>June 2026 · <a href="#emma">EMMA</a>, published in IEEE Robotics and Automation Letters (RA-L), was presented as an oral at ICRA 2026.</li>
         <li>March 2026 · We released <a href="#egoverse">EgoVerse</a>, a large-scale collaboration across academia and industry combining egocentric human videos with a scientific study of human-to-robot transfer.</li>
@@ -694,6 +823,7 @@
           Sept '22: <a href="https://uvrsabi.github.io" target="_blank" rel="noopener"><i>UVRSABI</i></a> released as an open-source software at <a href="https://cvit.iiit.ac.in/idms2022/" target="_blank" rel="noopener">IHub Data Mobility Summit 2022</a> and would be used for deployment of civil inspection by CRRI (Govt. of India).
         </li>
       </ul>
+    </div>
   </div>
 </div>
 
@@ -737,7 +867,7 @@
                   <h4 class="card-title exp-title text-muted mt-0 mb-1">Research Scientist</h4>
                   <h4 class="card-title exp-company text-muted my-0">Samsung Research America</h4>
                   <div class="text-muted exp-meta">October 2025 – Present <span class="middot-divider"></span> Mountain View, California</div>
-                  <p class="card-text mt-2">Research in the Robot Intelligence Lab on world action models and multimodal learning for dexterous, contact-rich manipulation.</p>
+                  <p class="card-text mt-2">Research in the Robot Intelligence Lab on Multimodal Foundation Models (including World Action Models) for dexterous, contact-rich manipulation.</p>
                 </div>
               </div>
             </div>
@@ -771,7 +901,7 @@
                   <h4 class="card-title exp-title text-muted mt-0 mb-1">Robot Learning (ML) Engineer</h4>
                   <h4 class="card-title exp-company text-muted my-0">Path Robotics</h4>
                   <div class="text-muted exp-meta">June – August 2025 <span class="middot-divider"></span> Columbus, Ohio</div>
-                  <p class="card-text mt-2">Developed an initial proof of concept for robot learning in manufacturing, spanning teleoperation, policy training, and deployment on a physical robot.</p>
+                  <p class="card-text mt-2">Developed an end-to-end robot learning POC for a manufacturing application, from teleoperation to training and deploying policies on a bimanual manipulator.</p>
                 </div>
               </div>
             </div>
@@ -815,14 +945,9 @@
                   <div class="card-text" style="margin-top: 10px;">
                     <i>Advisor: <a href="https://faculty.cc.gatech.edu/~danfei/">Dr. Danfei Xu</a></i>
                     <br>
-                    Focused on robot learning from human data, with projects including
+                    Research on robot learning from human data, with projects including
                     <a href="#egomimic">EgoMimic</a>, <a href="#egobridge">EgoBridge</a>,
                     <a href="#emma">EMMA</a>, and <a href="#egoverse">EgoVerse</a>.
-                  </div>
-          
-                  <div class="text-muted exp-meta mt-3">
-                    Keywords:
-                    <em>Robot Learning, Manipulation, Imitation Learning</em>
                   </div>
                 </div>
               </div>
@@ -868,12 +993,7 @@
                     <span class="middot-divider"></span>
                   </div>
                   <div class="card-text" style="margin-top: 10px;">
-                    Developed perception algorithms for intersection detection and navigation for HRI’s Autonomous Vehicle (AV) platform.
-                  </div>
-          
-                  <div class="text-muted exp-meta mt-3">
-                    Keywords:
-                    <em>Scene Understanding, ADAS, Robotics, Deep Learning</em>
+                    Curated driving data from HRI’s autonomous vehicle platform and developed perception methods for long-range intersection detection. Evaluated map-based models for predicting 3D virtual lanes and vehicle trajectories to support navigation.
                   </div>
                 </div>
               </div>
@@ -917,19 +1037,13 @@
           
                   <div class="card-text" style="margin-top: 10px;">
                     <div class="exp-meta">
-                      <b>Multi-backend framework support of GradSLAM in Ivy</b>
-                      <a href="https://summerofcode.withgoogle.com/programs/2023/projects/pUV5O2Hj" target="_blank" rel="noopener">[<u>WebSite</u>]</a>
+                      <b>GradSLAM with <a href="https://unify.ai/" target="_blank" rel="noopener">Unify AI</a></b>
+                      · <a href="https://summerofcode.withgoogle.com/programs/2023/projects/pUV5O2Hj" target="_blank" rel="noopener">Project page</a>
                     </div>
-                    <br>
-                    <ul>
-                      <li>Google Summer of Code '23 Contributor at <a href="https://unify.ai/" target="_blank" rel="noopener">Ivy - unify.ai</a></li>
-                      <li>Developed a multi-backend framework support (PyTorch, JAX, NumPy, Tensorflow) for GradSLAM library in Ivy, with an aim to optimize deployment through highly efficient frameworks like JAX.</li>
+                    <ul class="mt-2">
+                      <li>Extended GradSLAM, a differentiable SLAM system, to run across PyTorch, TensorFlow, JAX, and NumPy.</li>
+                      <li>Used graph compilation to integrate GradSLAM with JAX and optimize its performance for deployment.</li>
                     </ul>
-                  </div>
-          
-                  <div class="text-muted exp-meta mt-3">
-                    Keywords:
-                    <em>Robotics, Deep Learning, PyTorch, JAX, NumPy, Tensorflow</em>
                   </div>
                 </div>
               </div>
@@ -965,7 +1079,7 @@
           
                 <!-- Card Content -->
                 <div class="card-body">
-                  <h4 class="card-title exp-title text-muted mt-0 mb-1">Project Associate</h4>
+                  <h4 class="card-title exp-title text-muted mt-0 mb-1">Research Associate</h4>
                   <h4 class="card-title exp-company text-muted my-0">
                     <a href="https://robotics.iiit.ac.in/" target="_blank" rel="noopener">Robotics Research Centre (RRC), IIIT Hyderabad</a>
                   </h4>
@@ -980,9 +1094,9 @@
                       <i>Advisors: <a href="https://faculty.iiit.ac.in/~mkrishna/" target="_blank" rel="noopener">Prof. Madhava Krishna</a> and <a href="https://www.qut.edu.au/about/our-people/academic-profiles/s.garg" target="_blank" rel="noopener">Dr. Sourav Garg</a></i>
                       <br><br>
                       <ul>
-                        <li>Collaborated with ZF Friedrichshafen group and Queensland University of Technology (QUT) Robotics on improving perception and scene understanding for adverse weather conditions.</li>
-                        <li>Proposed <a href="https://gatedip.github.io/" target="_blank" rel="noopener">GDIP: Gated Differentiable Image Processing</a> which establishes a new SOTA for object detection in foggy and low-lighting conditions.</li>
-                        <li>Researched downstream problems like video object detection/tracking and explored Probabilistic Graphical Models (PGMs) for weather-agnostic feature refinement.</li>
+                        <li>Co-led a research project with ZF Friedrichshafen and Queensland University of Technology (QUT) Robotics to improve autonomous driving perception in adverse weather scenarios (foggy and low lighting conditions).</li>
+                        <li>Proposed <a href="https://gatedip.github.io/" target="_blank" rel="noopener">GDIP: Gated Differentiable Image Processing</a> (ICRA 2023), which achieved state-of-the-art object detection results in adverse weather conditions.</li>
+                        <li>Researched video-based object detection and tracking and explored probabilistic graphical models for refining visual features across weather conditions.</li>
                       </ul>
                     <!-- </ul> -->
                     <br>
@@ -1002,16 +1116,11 @@
                       <i>Advisors: <a href="https://faculty.iiit.ac.in/~mkrishna/" target="_blank" rel="noopener">Prof. Madhava Krishna</a>, <a href="https://ravika.github.io/" target="_blank" rel="noopener">Dr. Ravi Kiran</a>, and <a href="https://www.iiit.ac.in/people/faculty/Harikumar/" target="_blank" rel="noopener">Dr. Harikumar Kandath</a></i>
                       <br><br>
                       <ul>
-                        <li>Automated assessment of civil structures with the help of visual remote sensing.</li>
-                        <li>Utilized Structure-from-Motion, state estimation, odometry, etc., in conjunction with classical Computer Vision and Deep Learning-based visual inspection algorithms to robustly estimate critical structural parameters.</li>
-                        <li>Developed and released an open-source library (UVRSABI) for the community. More details <a href="https://uvrsabi.github.io" target="_blank" rel="noopener">here</a>.</li>
+                        <li>Developed a UAV-based visual inspection workflow to automate the assessment of civil structures.</li>
+                        <li>Combined structure from motion, state estimation, and odometry with classical computer vision and deep learning to estimate structural parameters from aerial imagery.</li>
+                        <li>Developed and released <a href="https://uvrsabi.github.io" target="_blank" rel="noopener">UVRSABI</a> (ECCV 2022 workshop) as an open-source library for automated building inspection.</li>
                       </ul>
                     <!-- </ul> -->
-                  </div>
-          
-                  <div class="text-muted exp-meta mt-3">
-                    Keywords:
-                    <em>Robotics, Computer Vision, Deep Learning, Reinforcement Learning, 3D Reconstruction, Autonomous Driving, ADAS, UAVs</em>
                   </div>
                 </div>
               </div>
@@ -1057,14 +1166,9 @@
                   <div class="card-text" style="margin-top: 10px;">
                     <i>Scrum Master/Team Lead: <a href="https://in.linkedin.com/in/shreyas-kulkarni-757b5aa4">Shreyas Kulkarni</a></i>
                     <ul style="margin-top: 10px;">
-                      <li>Responsible for B2B production-level full-stack software development.</li>
-                      <li>Developed cross-functional telecom software solutions for Comcast's Orion project (USA).</li>
-                      <li>Technical Stack: Java, ReactJS, SQL, Spring Boot, Maven, and Jenkins.</li>
+                      <li>Built full-stack features for Comcast’s Orion project, a telecom platform for business customers.</li>
+                      <li>Worked across the React frontend, Java and Spring Boot services, and SQL databases, using Maven and Jenkins for builds and CI.</li>
                     </ul>
-                  </div>
-                  <div class="text-muted exp-meta mt-3">
-                    Keywords:
-                    <em>Java, SQL, ReactJS, Object-oriented Programming, Microservices, Jenkins, Maven, Spring</em>
                   </div>
                 </div>
               </div>
@@ -1110,20 +1214,14 @@
                   <div class="card-text" style="margin-top: 10px;">
                     <i>Advisor: <a href="https://in.linkedin.com/in/sanjeevsharmaiitr">Sanjeev Sharma</a> (Founder & CEO - <a href="http://www.swaayatt-robots.com/" target="_blank" rel="noopener">Swaayatt Robots</a>)</i>
                     <ul style="margin-top: 10px;">
-                      <li>Improved Visual Odometry and SLAM pipelines for Level-5 Autonomy.</li>
-                      <li>Devised a semantic variant of the Iterative Closest Point (ICP) algorithm, outperforming vanilla ICP in terms of matching loss and convergence time on the Semantic KITTI dataset.</li>
-                      <li>Developed a low-level C++ library.</li>
+                      <li>Improved visual odometry and SLAM pipelines for Level-5 autonomous driving and developed a low-level C++ library to support the work.</li>
+                      <li>Proposed a semantic variant of Iterative Closest Point (ICP) that improved matching loss and resulted in faster convergence than vanilla ICP on SemanticKITTI.</li>
                     </ul>
                     <div class="btn-links">
                       <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://drive.google.com/file/d/1vVOS0-THyyHfewWQaUQQg0-pW-rFG336/view?usp=sharing" target="_blank" rel="noopener">
                         REPORT PDF
                       </a>
                     </div>
-                  </div>
-          
-                  <div class="text-muted exp-meta mt-3">
-                    Keywords:
-                    <em>Robotics, Mathematical Optimization, SLAM, ICP, LiDARs</em>
                   </div>
                 </div>
               </div>
@@ -1179,11 +1277,6 @@
                         CODE
                       </a> -->
                     </div>
-                  </div>
-          
-                  <div class="text-muted exp-meta mt-3">
-                    Keywords:
-                    <em>Face Recognition, Deep Learning</em>
                   </div>
                 </div>
               </div>
@@ -1354,8 +1447,11 @@
               <br> 
 
               <!-- Publication 5 -->
-              <div class="media stream-item-pub mt-4">
-                  <img src="path/to/image5.jpg" class="align-self-start mr-3" style="width: 150px; height: 150px;" alt="Autonomous Robot Image">
+              <div class="media stream-item-pub mt-4 flex-column flex-md-row">
+                  <div class="publication-teaser mr-md-3 mb-2">
+                    <img src="./images/agribot_gif.gif" class="img-fluid rounded w-100" loading="lazy"
+                         width="800" height="450" alt="AGRIBOT navigating a simulated farm and detecting weeds">
+                  </div>
                   <div class="media-body">
                       <a href="http://github.com/Dhruv2012/Autonomous-Farm-Robot" target="_blank" rel="noopener">Design of an Autonomous Agricultural Robot for Real-Time Weed Detection using CNN</a>
                       <div class="article-metadata">
