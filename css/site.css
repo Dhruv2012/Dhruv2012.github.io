@@ -209,3 +209,56 @@ body .home-section:nth-of-type(n) {
 #work_experience .experience .badge-pill.exp-fill {
   background-color: var(--site-accent) !important;
 }
+
+#work_experience .experience > .col,
+#work_experience .card-body,
+#publications .media-body {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 767.98px) {
+  #work_experience .experience > .col-auto {
+    display: none !important;
+  }
+
+  #work_experience .experience .card,
+  #publications .stream-item-pub {
+    flex-direction: column !important;
+  }
+
+  #work_experience .experience .logo-section {
+    width: auto !important;
+    padding: 1rem 1rem 0 !important;
+  }
+
+  #work_experience .experience .logo-section img {
+    max-width: min(120px, 100%) !important;
+    max-height: 96px;
+    object-fit: contain;
+    object-position: left center;
+  }
+
+  #work_experience .experience .card-body {
+    padding: 1rem;
+  }
+
+  #work_experience .experience .card-text ul {
+    padding-inline-start: 1.3rem;
+  }
+
+  #publications .stream-item-pub > :not(.media-body) {
+    max-width: min(250px, 100%) !important;
+    margin-right: 0 !important;
+    margin-bottom: 0.75rem;
+  }
+
+  #publications .media-body {
+    width: 100%;
+  }
+
+  #publications .btn-links .btn {
+    max-width: 100%;
+    white-space: normal;
+  }
+}
