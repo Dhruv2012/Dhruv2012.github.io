@@ -1,0 +1,211 @@
+body {
+  --site-background: #fff;
+  --site-card: #fff;
+  --site-text: #202124;
+  --site-muted: #62646a;
+  --site-divider: #e3e3e7;
+  --site-accent: #b509ac;
+  --site-accent-ink: #fff;
+  background: var(--site-background);
+  color: var(--site-text);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+body.dark {
+  --site-background: #1c1c1d;
+  --site-card: #242427;
+  --site-text: #e8e8e8;
+  --site-muted: #b9b9c1;
+  --site-divider: #424246;
+  --site-accent: #63c6df;
+  --site-accent-ink: #14181a;
+}
+
+#navbar-main,
+#navbar-main .navbar-collapse,
+#navbar-main .dropdown-menu,
+body .home-section:nth-of-type(n) {
+  background-color: var(--site-background);
+}
+
+#navbar-main {
+  border-bottom: 1px solid var(--site-divider);
+  box-shadow: none;
+}
+
+.home-section + .home-section {
+  border-top: 1px solid var(--site-divider);
+}
+
+.home-section .card {
+  background: var(--site-card);
+  border: 1px solid var(--site-divider);
+  box-shadow: none;
+}
+
+#navbar-main .navbar-brand,
+#navbar-main .nav-link,
+#navbar-main .dropdown-item,
+.home-section :is(h1, h2, h3, h4) {
+  color: var(--site-text);
+}
+
+#navbar-main .nav-link.active,
+#navbar-main .dropdown-item.active {
+  color: var(--site-accent) !important;
+}
+
+#navbar-main :is(.navbar-brand, .nav-link, .dropdown-item):is(:hover, :focus-visible),
+.home-section a[href]:not(.btn),
+.home-section .card h4 a[href] {
+  color: var(--site-accent);
+}
+
+.home-section a[href]:not(.btn):hover {
+  text-decoration: underline;
+}
+
+.home-section :is(.article-metadata, .exp-meta, .text-muted) {
+  color: var(--site-muted) !important;
+}
+
+.home-section .card .card-text,
+.home-section .card .card-text p {
+  color: var(--site-text) !important;
+}
+
+.home-section :is(.btn-outline-primary, .project-filters .btn.btn-primary) {
+  color: var(--site-accent);
+  border-color: var(--site-divider);
+  background-color: transparent;
+}
+
+.home-section :is(.btn-outline-primary, .project-filters .btn.btn-primary):is(:hover, :focus, :active, .active) {
+  color: var(--site-accent-ink);
+  border-color: var(--site-accent);
+  background-color: var(--site-accent) !important;
+}
+
+:is(#navbar-main, .home-section) a:focus-visible {
+  outline: 2px solid var(--site-accent);
+  outline-offset: 2px;
+}
+
+#navbar-main,
+.home-section .article-metadata,
+.home-section .exp-meta {
+  font-size: 15px;
+}
+
+.home-section .card h4,
+#publications .media-body > a {
+  font-size: 17px;
+}
+
+.home-section .card .card-text,
+.home-section .card .card-text p {
+  font-size: 16px !important;
+}
+
+.recent-scroll {
+  max-height: 13rem;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  scrollbar-color: var(--site-accent) var(--site-background);
+  padding: 0.5rem 0.65rem 0.5rem 0;
+  border-block: 1px solid var(--site-divider);
+}
+
+.recent-scroll:focus-visible {
+  outline: 2px solid var(--site-accent);
+  outline-offset: 2px;
+}
+
+.recent-scroll li + li {
+  margin-top: 0.35rem;
+}
+
+.publication-teaser {
+  flex: 0 0 auto;
+  width: 215px;
+  max-width: 100%;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-auto-rows: 1fr;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+@media (min-width: 769px) {
+  .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1200px) {
+  .project-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.project-grid .project-card {
+  width: auto;
+  margin: 0;
+}
+
+.project-grid .card {
+  height: 100%;
+}
+
+.project-grid .card-image {
+  flex-shrink: 0;
+  aspect-ratio: 16 / 9;
+  min-height: 0;
+  background-color: var(--site-background);
+}
+
+.project-grid .card-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.featured-grid .card h4 {
+  margin-top: 0;
+  color: var(--site-text);
+  text-transform: none;
+}
+
+.featured-video-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  aspect-ratio: 16 / 9;
+  gap: 2px;
+  background: var(--site-divider);
+}
+
+.featured-video-pair .card-image {
+  aspect-ratio: auto;
+}
+
+.featured-grid .featured-award {
+  display: grid;
+  place-items: center;
+  background: var(--site-card);
+  color: var(--site-accent);
+  font-size: 3.25rem;
+}
+
+#work_experience .experience .col.border-right,
+#work_experience .experience .badge-pill.border {
+  border-color: var(--site-accent) !important;
+}
+
+#work_experience .experience .badge-pill.exp-fill {
+  background-color: var(--site-accent) !important;
+}

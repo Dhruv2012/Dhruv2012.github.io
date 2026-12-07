@@ -270,141 +270,7 @@
 
   <title>Dhruv Patel</title>
 
-  <style>
-    body {
-      --site-background: #fff;
-      --site-card: #fff;
-      --site-text: #202124;
-      --site-muted: #62646a;
-      --site-divider: #e3e3e7;
-      --site-accent: #b509ac;
-      --site-accent-ink: #fff;
-      background: var(--site-background);
-      color: var(--site-text);
-      font-size: 16px;
-      line-height: 1.6;
-    }
-
-    body.dark {
-      --site-background: #1c1c1d;
-      --site-card: #242427;
-      --site-text: #e8e8e8;
-      --site-muted: #b9b9c1;
-      --site-divider: #424246;
-      --site-accent: #63c6df;
-      --site-accent-ink: #14181a;
-    }
-
-    #navbar-main,
-    #navbar-main .navbar-collapse,
-    #navbar-main .dropdown-menu,
-    body .home-section:nth-of-type(n) {
-      background-color: var(--site-background);
-    }
-
-    #navbar-main {
-      border-bottom: 1px solid var(--site-divider);
-      box-shadow: none;
-    }
-
-    .home-section + .home-section {
-      border-top: 1px solid var(--site-divider);
-    }
-
-    .home-section .card {
-      background: var(--site-card);
-      border: 1px solid var(--site-divider);
-      box-shadow: none;
-    }
-
-    #navbar-main .navbar-brand,
-    #navbar-main .nav-link,
-    #navbar-main .dropdown-item,
-    .home-section :is(h1, h2, h3, h4) {
-      color: var(--site-text);
-    }
-
-    #navbar-main .nav-link.active,
-    #navbar-main .dropdown-item.active {
-      color: var(--site-accent) !important;
-    }
-
-    #navbar-main :is(.navbar-brand, .nav-link, .dropdown-item):is(:hover, :focus-visible),
-    .home-section a[href]:not(.btn),
-    .home-section .card h4 a[href] {
-      color: var(--site-accent);
-    }
-
-    .home-section a[href]:not(.btn):hover {
-      text-decoration: underline;
-    }
-
-    .home-section :is(.article-metadata, .exp-meta, .text-muted) {
-      color: var(--site-muted) !important;
-    }
-
-    .home-section .card .card-text,
-    .home-section .card .card-text p {
-      color: var(--site-text) !important;
-    }
-
-    .home-section :is(.btn-outline-primary, .project-filters .btn.btn-primary) {
-      color: var(--site-accent);
-      border-color: var(--site-divider);
-      background-color: transparent;
-    }
-
-    .home-section :is(.btn-outline-primary, .project-filters .btn.btn-primary):is(:hover, :focus, :active, .active) {
-      color: var(--site-accent-ink);
-      border-color: var(--site-accent);
-      background-color: var(--site-accent) !important;
-    }
-
-    :is(#navbar-main, .home-section) a:focus-visible {
-      outline: 2px solid var(--site-accent);
-      outline-offset: 2px;
-    }
-
-    #navbar-main,
-    .home-section .article-metadata,
-    .home-section .exp-meta {
-      font-size: 15px;
-    }
-
-    .home-section .card h4,
-    #publications .media-body > a {
-      font-size: 17px;
-    }
-
-    .home-section .card .card-text,
-    .home-section .card .card-text p {
-      font-size: 16px !important;
-    }
-
-    .recent-scroll {
-      max-height: 13rem;
-      overflow-y: auto;
-      scrollbar-gutter: stable;
-      scrollbar-color: var(--site-accent) var(--site-background);
-      padding: 0.5rem 0.65rem 0.5rem 0;
-      border-block: 1px solid var(--site-divider);
-    }
-
-    .recent-scroll:focus-visible {
-      outline: 2px solid var(--site-accent);
-      outline-offset: 2px;
-    }
-
-    .recent-scroll li + li {
-      margin-top: 0.35rem;
-    }
-
-    .publication-teaser {
-      flex: 0 0 auto;
-      width: 215px;
-      max-width: 100%;
-    }
-  </style>
+  <link rel="stylesheet" href="/css/site.css">
 
 </head>
 
@@ -461,7 +327,7 @@
 
     
     <button type="button" class="navbar-toggler" data-toggle="collapse"
-            data-target="#navbar-content" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
+            data-target="#navbar-content" aria-controls="navbar-content" aria-expanded="false" aria-label="Toggle navigation">
     <span><i class="fas fa-bars"></i></span>
     </button>
     
@@ -496,27 +362,13 @@
           <a class="nav-link" href="/#projects" data-target="#projects"><span>Projects</span></a>
         </li>
 
-        <!-- <li class="nav-item">
-          <a class="nav-link" href="/#teaching" data-target="#teaching"><span>Teaching</span><span class="caret"></span></a>
-          </a>
-        </li>  -->
-        <li class="nav-item dropdown">
-          <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown" aria-haspopup="true"><span>Other</span><span class="caret"></span>
-          </a>
-          <div class="dropdown-menu">
-              <a class="dropdown-item" href="/#achievements" data-target="#achievements"><span>Featured</span></a>
-              <a class="dropdown-item" href="/#teaching" data-target="#teaching"><span>Teaching</span></a>
-          </div>
-        </li>        
+        <li class="nav-item">
+          <a class="nav-link" href="/#achievements" data-target="#achievements"><span>Featured</span></a>
+        </li>
 
-        <!-- <li class="nav-item">
-          <a class="nav-link " href="/#contact" data-target="#contact"><span>Contact</span></a>
-        </li> -->
-
-        <!-- <li class="nav-item">
-          <a class="nav-link " href="/files/Dhruv_Patel_Resume.pdf" target="_blank" rel="noopener"><span>CV</span></a>
-        </li> -->
-        
+        <li class="nav-item">
+          <a class="nav-link" href="/teaching-service.html"><span>Teaching &amp; Service</span></a>
+        </li>
       </ul>
     </div>
 
@@ -689,14 +541,14 @@
     
     <h1>About me</h1>
 
-    <h4>NOTE: Website content is not updated frequently. Please check <a href="https://www.linkedin.com/in/dhruv2012/" target="_blank" rel="noopener">LinkedIn</a> for the most recent updates.</h4>
+    <!-- <h4>NOTE: Website content is not updated frequently. Please check <a href="https://www.linkedin.com/in/dhruv2012/" target="_blank" rel="noopener">LinkedIn</a> for the most recent updates.</h4> -->
 
 <p>
-  I am a Research Scientist at <b>Samsung Research America</b>, working on <b>robot learning and multimodal foundation models for contact-rich manipulation</b>. My current research focuses on <b>World Action Models (WAMs)</b>, dexterous manipulation, and multimodal learning for physical interaction, with the broader goal of building general-purpose robot intelligence for home and manufacturing applications.
+  I am a Research Scientist at <b><a href="https://sra.samsung.com/">Samsung Research America</a></b>, working on <b>robot learning and multimodal foundation models for contact-rich manipulation</b>. My current research focuses on <b>World Action Models (WAMs)</b>, dexterous manipulation, and multimodal learning for physical interaction, with the broader goal of building general-purpose robot intelligence for home and manufacturing applications.
 </p>
 
 <p>
-  I completed my <b>M.S. in Robotics at Georgia Tech</b>, where I worked with
+  I completed my graduation in <b>Robotics at Georgia Tech</b>, where I worked with
   <a href="https://faculty.cc.gatech.edu/~danfei/" target="_blank" rel="noopener">Dr. Danfei Xu</a>
   in the
   <a href="https://rl2.cc.gatech.edu/" target="_blank" rel="noopener">Robot Learning and Reasoning (RL2) Lab</a>
@@ -704,7 +556,7 @@
   <a href="https://egomimic.github.io/" target="_blank" rel="noopener">EgoMimic</a>,
   <a href="https://ego-bridge.github.io/" target="_blank" rel="noopener">EgoBridge</a>, and
   <a href="https://ego-moma.github.io/" target="_blank" rel="noopener">EMMA</a>. I also contributed to
-  <a href="https://egoverse.ai/" target="_blank" rel="noopener">EgoVerse</a>, a large-scale collaboration on egocentric human videos for robot learning involving Georgia Tech, Stanford University, UC San Diego, ETH Zürich, MIT, Meta, Mecka AI, and Scale AI. The project includes a scientific study of human-to-robot transfer.
+  <a href="https://egoverse.ai/" target="_blank" rel="noopener">EgoVerse</a>, a large-scale collaboration among Georgia Tech, Stanford University, UC San Diego, ETH Zürich, MIT, Meta, Mecka AI, and Scale AI that uses large-scale egocentric human videos to study human-to-robot transfer.
 </p>
 
 <p>
@@ -718,11 +570,11 @@
 <p>
   Prior to Georgia Tech, I was a Research Associate at the
   <a href="https://robotics.iiit.ac.in/index.html" target="_blank" rel="noopener">Robotics Research Center, IIIT Hyderabad</a>,
-  focusing on adverse-weather perception for autonomous driving in collaboration with
+  co-leading research on robust autonomous driving perception for adverse weather conditions in collaboration with
   <a href="https://www.qut.edu.au/research/centre-for-robotics" target="_blank" rel="noopener">Queensland University of Technology (QUT)</a>
   and
   <a href="https://www.zf.com/mobile/en/homepage/homepage.html" target="_blank" rel="noopener">ZF Friedrichshafen</a>,
-  while also leading research on UAV-based visual remote sensing for automated building inspection and civil infrastructure assessment. Earlier, I contributed to SLAM and LiDAR mapping for autonomous driving at
+  while also leading research on UAV-based visual remote sensing for structural safety inspection. Earlier, I contributed to SLAM and LiDAR mapping for autonomous driving at
   <a href="http://www.swaayatt-robots.com/" target="_blank" rel="noopener">Swaayatt Robots</a>
   and held a Software Engineering role at
   <a href="https://www.amdocs.com/" target="_blank" rel="noopener">Amdocs</a>.
@@ -744,7 +596,7 @@
 
           <li>Robot learning from human demonstrations</li>
           <li>Multimodal foundation models</li>
-          <li>Dexterous and mobile manipulation</li>
+          <li>Dexterous manipulation</li>
                     
         </ul>
       </div>
@@ -804,6 +656,7 @@
         <li>
           Nov '23: Started working with <a href="https://faculty.cc.gatech.edu/~danfei/" target="_blank" rel="noopener">Prof. Danfei Xu</a> at the <a href="http://rl2.cc.gatech.edu/" target="_blank" rel="noopener">Robot Learning and Reasoning Lab (RL2)</a>, Georgia Tech.
         </li>
+        <li>August 2023 · Received the <a href="https://www.tatatrusts.org/our-work/individual-grants-programme/education-grants">J. N. Tata Endowment Scholarship</a> for graduate study at Georgia Tech.</li>
         <li>
           August '23: Started MS in Robotics at Georgia Tech! Graduate Teaching Assistant for <a href="https://www.humphreyshi.com/vision" target="_blank" rel="noopener">CS6476: Computer Vision</a>.
         </li>
@@ -865,7 +718,7 @@
                 </div>
                 <div class="card-body">
                   <h4 class="card-title exp-title text-muted mt-0 mb-1">Research Scientist</h4>
-                  <h4 class="card-title exp-company text-muted my-0">Samsung Research America</h4>
+                  <h4 class="card-title exp-company text-muted my-0"><a href="https://sra.samsung.com/">Samsung Research America</a></h4>
                   <div class="text-muted exp-meta">October 2025 – Present <span class="middot-divider"></span> Mountain View, California</div>
                   <p class="card-text mt-2">Research in the Robot Intelligence Lab on Multimodal Foundation Models (including World Action Models) for dexterous, contact-rich manipulation.</p>
                 </div>
@@ -899,7 +752,7 @@
                 </div>
                 <div class="card-body">
                   <h4 class="card-title exp-title text-muted mt-0 mb-1">Robot Learning (ML) Engineer</h4>
-                  <h4 class="card-title exp-company text-muted my-0">Path Robotics</h4>
+                  <h4 class="card-title exp-company text-muted my-0"><a href="https://www.path-robotics.com/">Path Robotics</a></h4>
                   <div class="text-muted exp-meta">June – August 2025 <span class="middot-divider"></span> Columbus, Ohio</div>
                   <p class="card-text mt-2">Developed an end-to-end robot learning POC for a manufacturing application, from teleoperation to training and deploying policies on a bimanual manipulator.</p>
                 </div>
@@ -935,7 +788,7 @@
                 <div class="card-body">
                   <h4 class="card-title exp-title text-muted mt-0 mb-1">Graduate Student Researcher</h4>
                   <h4 class="card-title exp-company text-muted my-0">
-                    Robot Learning and Reasoning Lab (RL2), Georgia Tech
+                    <a href="https://rl2.cc.gatech.edu/">Robot Learning and Reasoning Lab (RL2), Georgia Tech</a>
                   </h4>
                   <div class="text-muted exp-meta">
                     Nov 2023 – May 2025
@@ -1471,8 +1324,477 @@
   </div>
 </section>
 
+  <section id="projects" class="home-section wg-portfolio">
+    <div class=home-section-bg>
+    </div>
+    <div class=container>
+      <div class="row justify-content-center">
+        <div class="section-heading col-12 mb-3 text-center">
+          <h1>Projects</h1>
+        </div>
+        <div class="col-12 col-lg-10">
+          <div class="project-toolbar" hidden>
+            <div class=project-filters>
+              <div class="btn-toolbar d-flex justify-content-center">
+                <div class="btn-group flex-wrap">
+                  <button type="button" data-filter=".js-id-Self" class="btn btn-primary btn-lg active" aria-pressed="true">All</button>
+                  <button type="button" data-filter=".js-id-deep-learning" class="btn btn-primary btn-lg" aria-pressed="false">Deep Learning</button>
+                  <button type="button" data-filter=".js-id-computer-vision" class="btn btn-primary btn-lg" aria-pressed="false">Computer Vision</button>
+                  <button type="button" data-filter=".js-id-robot-manipulation" class="btn btn-primary btn-lg" aria-pressed="false">Robot Manipulation</button>
+                  <button type="button" data-filter=".js-id-autonomous-driving" class="btn btn-primary btn-lg" aria-pressed="false">Autonomous Driving</button>
+                  <button type="button" data-filter=".js-id-slam" class="btn btn-primary btn-lg" aria-pressed="false">SLAM</button>
 
-  
+                  <button type="button" data-filter=".js-id-other" class="btn btn-primary btn-lg" aria-pressed="false">Other</button>
+
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="project-grid">
+
+            <!-- <div class="project-card project-item js-id-computer-vision js-id-slam js-id-Self" style="position: absolute; left: 0px; top: 0px;">
+              <div class="card">
+
+
+                <a href="" target="_blank" rel="noopener" class="card-image hover-overlay">
+                  <img src="/images/turtlebot3.jpg"  height=304 width=440 loading=lazy>
+                </a>
+
+                <div class="card-text">
+                  <h4><a href="" target="_blank" rel="noopener">Turtlebot3 ROS2</a></h4>
+
+                  <div class="article-style">
+                    <p>Object following, path planning and navigation algorithms using ROS2 software stack on Turtlebot3 platform</p>
+                  </div>
+
+                </div>
+              </div>
+            </div> -->
+            <div class="project-card project-item js-id-deep-learning js-id-robot-manipulation js-id-computer-vision js-id-Self">
+              <div class="card">
+                <a href="https://egoverse.ai/" target="_blank" rel="noopener" class="card-image hover-overlay">
+                  <img src="./images/egoverse-teaser.gif" loading="lazy" alt="EgoVerse teaser">
+                </a>
+                <div class="card-text">
+                  <h4><a href="https://egoverse.ai/" target="_blank" rel="noopener">EgoVerse</a></h4>
+                  <div class="article-style">
+                    <p>A large-scale effort across academia and industry to collect egocentric human videos and study how they transfer to robots across labs, tasks, and platforms.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card project-item js-id-deep-learning js-id-robot-manipulation js-id-computer-vision js-id-Self">
+              <div class="card">
+                <a href="https://ego-bridge.github.io/" target="_blank" rel="noopener" class="card-image hover-overlay">
+                  <img src="./images/egobridge-teaser.png" loading="lazy" alt="EgoBridge teaser">
+                </a>
+                <div class="card-text">
+                  <h4><a href="https://ego-bridge.github.io/" target="_blank" rel="noopener">EgoBridge</a></h4>
+                  <div class="article-style">
+                    <p>Domain adaptation that aligns human and robot data for generalizable imitation learning.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+
+            <div class="project-card project-item js-id-deep-learning js-id-robot-manipulation js-id-computer-vision js-id-Self">
+              <div class="card">
+                <a href="https://ego-moma.github.io/" target="_blank" rel="noopener" class="card-image hover-overlay">
+                  <img src="./images/emma-teaser.gif" loading="lazy" alt="EgoMimic-Mobile (EMMA) teaser">
+                </a>
+                <div class="card-text">
+                  <h4><a href="https://ego-moma.github.io/" target="_blank" rel="noopener">EgoMimic-Mobile (EMMA)</a></h4>
+                  <div class="article-style">
+                    <p>Mobile manipulation learned from egocentric human motion and stationary robot demonstrations.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card project-item js-id-deep-learning js-id-robot-manipulation js-id-computer-vision js-id-slam js-id-Self">
+              <div class="card">
+
+
+                <a href="https://egomimic.github.io/" target="_blank" rel="noopener" class="card-image hover-overlay">
+                  <img src="/images/egomimic_gif.gif" loading=lazy>
+                </a>
+
+                <div class="card-text">
+                  <h4><a href="https://egomimic.github.io/" target="_blank" rel="noopener">EgoMimic: Scaling Imitation Learning via Egocentric Video</a></h4>
+
+                  <div class="article-style">
+                    <p>End-to-end robot learning for generalizable bimanual robot manipulation from embodied human data</p>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card project-item js-id-deep-learning js-id-robot-manipulation js-id-computer-vision js-id-Self">
+              <div class="card">
+
+
+                <a href="https://drive.google.com/file/d/1aszv5VBM8u0oIkkQUjhFiaIWjVR6CYDd/view?usp=sharing" target="_blank" rel="noopener" class="card-image hover-overlay">
+                  <img src="/images/policyadaptation.png" loading=lazy>
+                </a>
+
+                <div class="card-text">
+                  <h4><a href="https://drive.google.com/file/d/1aszv5VBM8u0oIkkQUjhFiaIWjVR6CYDd/view?usp=sharing" target="_blank" rel="noopener">Zero-shot policy adaptation: Diffusion Models + LLMs</a></h4>
+
+                  <div class="article-style">
+                    <p>Zero-shot adaptation leveraging inference-time flexibility (diffusion models) and expressivity (LLMs)</p>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card project-item js-id-computer-vision js-id-deep-learning js-id-robot-manipulation js-id-Self">
+              <div class="card">
+
+
+                <a href="https://drive.google.com/drive/folders/1m_PwApWkAomH1qzc5sKq_tDXRgGK6g3Y?usp=sharing" target="_blank" rel="noopener" class="card-image hover-overlay">
+                  <img src="images/dlm.gif" height=304 width=440 loading=lazy>
+                </a>
+
+                <div class="card-text">
+                  <h4><a href="https://drive.google.com/drive/folders/1m_PwApWkAomH1qzc5sKq_tDXRgGK6g3Y?usp=sharing" target="_blank" rel="noopener">Behavior Cloning and Dynamics Models for Robot Manipulation</a></h4>
+
+                  <div class="article-style">
+                    <p>MLP, RNN, Diffusion policy variants and learning dynamics models in Robomimic</p>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+
+            <div class="project-card project-item js-id-computer-vision js-id-deep-learning js-id-robot-manipulation js-id-Self">
+              <div class="card">
+
+
+                <a href="https://vlm-dfr.github.io/" target="_blank" rel="noopener" class="card-image hover-overlay">
+                  <img src="images/VLM-DFR.gif" height=304 width=440 loading=lazy>
+                </a>
+
+                <div class="card-text">
+                  <h4><a href="https://vlm-dfr.github.io/" target="_blank" rel="noopener">Vision-Language Models for Dense Feedback Reward</a></h4>
+
+                  <div class="article-style">
+                    <p>VLMs for Natural Language Human Feedback</p>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+
+            <div class="project-card project-item js-id-computer-vision js-id-slam js-id-Self">
+              <div class="card">
+
+
+                <a href="/projects/robocon/" target="_blank" rel="noopener" class="card-image hover-overlay">
+                  <img src="/images/robocon2019_robots.jpg" loading=lazy>
+                </a>
+
+                <div class="card-text">
+                  <h4><a href="/projects/robocon/" target="_blank" rel="noopener">Asia-Pacific Robotics Contest 2018 & 2019</a></h4>
+
+                  <div class="article-style">
+                    <p>Autonomous Navigation for OmniDrive and Quadruped robots</p>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+
+            <div class="project-card project-item js-id-computer-vision js-id-deep-learning js-id-Self">
+              <div class="card">
+
+
+                <a href="https://uvrsabi.github.io" target="_blank" rel="noopener" class="card-image hover-overlay">
+                  <img src="images/uvrsabi_project.jpg" height=304 width=440 loading=lazy>
+                </a>
+
+                <div class="card-text">
+                  <h4><a href="https://uvrsabi.github.io" target="_blank" rel="noopener">UAV-based Assessment of Civil Structures</a></h4>
+
+                  <div class="article-style">
+                    <p>Automated building inspection using the aerial images captured using UAV.</p>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+            <div class="project-card project-item js-id-computer-vision js-id-deep-learning js-id-Self">
+              <div class="card">
+
+
+                <a href="/dodgedrone/" target="_blank" rel="noopener" class="card-image hover-overlay">
+                  <img src="images/obstacle.jpg" height=304 width=440 loading=lazy>
+                </a>
+
+                <div class="card-text">
+                  <h4><a href="/dodgedrone/" target="_blank" rel="noopener">Obstacle Avoidance for UAV</a></h4>
+
+                  <div class="article-style">
+                    <p>Predicting an obstacle-free patch for high level control commands</p>
+                    <!-- <p>Learning optimal policies for obstacle avoidance using imitation from offline egocentric videos</p> -->
+                  </div>
+
+                </div>
+              </div>
+
+            </div>
+
+            <div class="project-card project-item js-id-computer-vision js-id-deep-learning js-id-Self">
+              <div class="card">
+
+
+                <a href="https://devpost.com/software/fyt-buddy"  target="_blank" rel="noopener" class="card-image hover-overlay">
+                  <img src="images/dotslash3.0.png" height=204 width=440 loading=lazy>
+                </a>
+
+                <div class="card-text">
+                  <h4><a href="https://devpost.com/software/fyt-buddy" target="_blank" rel="noopener">Fytbuddy: A real-time gym fitness trainer</a></h4>
+
+                  <div class="article-style">
+                    <p>A web app-based e-trainer using a flask web server and a Deep Learning-based model for posture correction</p>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+            <div class="project-card project-item js-id-computer-vision js-id-deep-learning js-id-Self">
+              <div class="card">
+
+
+                <a href="https://github.com/Dhruv2012/Autonomous-Farm-Robot"  target="_blank" rel="noopener" class="card-image hover-overlay">
+                  <img src="images/agribot_gif.gif" height=304 width=440 loading=lazy>
+                </a>
+
+                <div class="card-text">
+                  <h4><a href="https://github.com/Dhruv2012/Autonomous-Farm-Robot" target="_blank" rel="noopener">Autonomous Agricultural Robot</a></h4>
+
+                  <div class="article-style">
+                    <p> AGRIBOT to solve crop weed classification problem</p>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card project-item js-id-other js-id-Self">
+              <div class="card">
+
+
+                <a href="https://github.com/Dhruv2012/Wireless-RFID" target="_blank" rel="noopener" class="card-image hover-overlay">
+                  <img src="images/rfid_gif.gif" height=304 width=440 loading=lazy>
+                </a>
+
+                <div class="card-text">
+                  <h4><a href="https://github.com/Dhruv2012/Wireless-RFID" target="_blank" rel="noopener">RFID System</a></h4>
+
+                  <div class="article-style">
+                    <p>Identification system using RFID reader, LCD display and Atmel AVR microcontroller. </p>
+                  </div>
+
+                </div>
+              </div>
+
+            </div>
+
+            <div class="project-card project-item js-id-deep-learning js-id-computer-vision js-id-Self">
+              <div class="card">
+
+
+                <a href="https://srtgan.github.io"  target="_blank" rel="noopener" class="card-image hover-overlay">
+                  <img src="images/srtgan_architecture.jpg" height=304 width=440 loading=lazy>
+                </a>
+
+                <div class="card-text">
+                  <h4><a href="https://srtgan.github.io" target="_blank" rel="noopener">Image Super-Resolution</a></h4>
+
+                  <div class="article-style">
+                    <p>A triplet loss-based optimization framework for Image Super-Resolution</p>
+                  </div>
+
+                </div>
+              </div>
+
+            </div>
+            <div class="project-card project-item js-id-slam js-id-autonomous-driving js-id-Self">
+              <div class="card">
+
+
+                <a href="https://drive.google.com/file/d/1vVOS0-THyyHfewWQaUQQg0-pW-rFG336/view?usp=sharing" target="_blank" rel="noopener" class="card-image hover-overlay">
+                  <img src="images/swaayatt_mapping.png" height=304 width=440 loading=lazy>
+                </a>
+
+                <div class="card-text">
+                  <h4><a href="https://drive.google.com/file/d/1vVOS0-THyyHfewWQaUQQg0-pW-rFG336/view?usp=sharing" target="_blank" rel="noopener">Mapping for level-5 Autonomy</a></h4>
+
+                  <div class="article-style">
+                    <p> Improved point cloud registration and mapping using semantic ICP</p>
+                  </div>
+
+                </div>
+              </div>
+
+            </div>
+            <div class="project-card project-item js-id-computer-vision js-id-autonomous-driving js-id-deep-learning js-id-Self">
+              <div class="card">
+
+
+                <a href="https://gatedip.github.io/" target="_blank" rel="noopener" class="card-image hover-overlay">
+                  <img src="images/gdip_dark.gif" height=304 width=440 loading=lazy>
+                </a>
+
+                <div class="card-text">
+                  <h4><a href="https://gatedip.github.io/" target="_blank" rel="noopener">Object Detection in Adverse weather setting</a></h4>
+
+                  <div class="article-style">
+                    <p>Gated Differentiable Image Processing (GDIP), a domain-agnostic architecture for object detection in adverse conditions.</p>
+                  </div>
+
+                </div>
+              </div>
+
+            </div>
+
+
+            <div class="project-card project-item js-id-other js-id-autonomous-driving js-id-Self">
+              <div class="card">
+
+
+                <a href="" target="_blank" rel="noopener" class="card-image hover-overlay">
+                  <img src="images/path_algorithms.gif" height=304 width=440 loading=lazy>
+                </a>
+
+                <div class="card-text">
+                  <h4><a href="" target="_blank" rel="noopener">Implementation of Path Searching/Tracking algorithms</a></h4>
+
+                  <div class="article-style">
+                    <p>Implemented path search/track algorithms like Pure Pursuit, Djikstra, A-star etc.</p>
+                  </div>
+
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+          </div>
+      </div>
+
+    </div>
+
+      </section>
+
+  <section id="achievements" class="home-section">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-10">
+          <h1>Featured</h1>
+          <div class="project-grid featured-grid">
+            <article class="project-card">
+              <div class="card">
+                <a class="card-image hover-overlay" href="https://ai.meta.com/blog/egomimic-project-aria-georgia-tech-ego4d-robotics-embodied-ai/" aria-label="Read Meta AI’s feature on EgoMimic">
+                  <img src="/images/egomimic-feature.jpg" loading="lazy" alt="EgoMimic robot demonstrations across indoor and outdoor settings">
+                </a>
+                <div class="card-text">
+                  <h4>EgoMimic in the Meta AI Blog</h4>
+                  <p>Meta AI featured how EgoMimic uses first-person video from Project Aria glasses to teach robots everyday manipulation tasks.</p>
+                  <a href="https://ai.meta.com/blog/egomimic-project-aria-georgia-tech-ego4d-robotics-embodied-ai/">Read the Meta AI feature</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="card">
+                <a class="card-image hover-overlay" href="https://uvrsabi.github.io/" aria-label="Visit the UVRSABI project">
+                  <img src="/images/uvrsabi-1.png" loading="lazy" alt="UVRSABI building inspection workflow, from aerial video to structural measurements">
+                </a>
+                <div class="card-text">
+                  <h4>UAV-based Visual Remote Sensing for Automated Building Inspection (UVRSABI)</h4>
+                  <p>Spotlight paper at the CVCIE Workshop at ECCV 2022. Inaugurated by the Central Road Research Institute (CRRI) at the iHub-Data Mobility Summit.</p>
+                  <a href="https://vap.aau.dk/cvcie/">ECCV workshop</a> ·
+                  <a href="https://cvit.iiit.ac.in/idms2022/">Launch event</a> ·
+                  <a href="https://uvrsabi.github.io/">Project site</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="card">
+                <a class="card-image hover-overlay" href="https://youtu.be/ZpJ30BO_AR4" aria-label="Watch the AGRIBOT presentation">
+                  <img src="/images/agribot-feature.jpg" loading="lazy" alt="AGRIBOT presentation slide showing the robot’s CAD models">
+                </a>
+                <div class="card-text">
+                  <h4>AGRIBOT</h4>
+                  <p>Our autonomous farm robot project received TEQIP-III funding from the Government of India and was presented at a ROS Agriculture community meetup.</p>
+                  <a href="https://youtu.be/ZpJ30BO_AR4">Watch the presentation</a> ·
+                  <a href="https://github.com/Dhruv2012/Autonomous-Farm-Robot">Project repository</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="card">
+                <div class="featured-video-pair">
+                  <a class="card-image hover-overlay" href="https://youtu.be/zMSO-PgE44Q" aria-label="Watch RoboCon 2018">
+                    <img src="/images/robocon-2018-thumbnail.jpg" loading="lazy" alt="RoboCon 2018 YouTube thumbnail">
+                  </a>
+                  <a class="card-image hover-overlay" href="https://youtu.be/3LUQF1nshIs" aria-label="Watch RoboCon 2019">
+                    <img src="/images/robocon-2019-thumbnail.jpg" loading="lazy" alt="RoboCon 2019 robot on the competition field">
+                  </a>
+                </div>
+                <div class="card-text">
+                  <h4>RoboCon 2018 &amp; 2019</h4>
+                  <p>Our team placed 12th in 2018 and 13th in 2019 among more than 100 universities at the Asia-Pacific Robot Contest.</p>
+                  <a href="https://youtu.be/zMSO-PgE44Q">2018 video</a> ·
+                  <a href="https://youtu.be/3LUQF1nshIs">2019 video</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="card">
+                <div class="card-image featured-award" aria-hidden="true">
+                  <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div class="card-text">
+                  <h4>J. N. Tata Endowment Scholarship</h4>
+                  <p>Received this merit-based scholarship in August 2023 for graduate study at Georgia Tech. Since 1892, the Endowment has supported more than 5,800 scholars, including former Indian President K. R. Narayanan and scientists such as astrophysicist Jayant Narlikar.</p>
+                  <a href="https://www.tatatrusts.org/our-work/individual-grants-programme/education-grants">About the scholarship</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="card">
+                <div class="card-image featured-award" aria-hidden="true">
+                  <i class="fas fa-award"></i>
+                </div>
+                <div class="card-text">
+                  <h4>Stirling Engine</h4>
+                  <p>Won Best Working Model at the Physical Research Laboratory’s National Science Day celebrations while in 12th grade.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
 
   <!-- <section id="projects" class="home-section wg-portfolio   "  >
     <div class="container">
@@ -1480,7 +1802,7 @@
         <div class="col-12 col-lg-4 section-heading">
           <h1>Projects</h1>
         </div>
-        <div class="col-12 col-lg-8"> 
+        <div class="col-12 col-lg-8">
           <div class="row experience">
             <div class="col py-2">
 
@@ -1515,7 +1837,7 @@
                       </a>
                   </div>
                   </div>
-                  <div class="text-muted exp-meta">  
+                  <div class="text-muted exp-meta">
                     Keywords:
                     <em>Robotics, Deep Learning, Sensor fusion, Autonomous Navigation, NVIDIA Jetson Nano.</em>
                   </div>
@@ -1549,14 +1871,14 @@
                     </li>
                     <p></p>
                     <div class="btn-links">
-                      <span>For more information please go to 
+                      <span>For more information please go to
                       <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/projects/robocon" target="_blank" rel="noopener">
                           PROJECT PAGE
                       </a>
                       </span>
                   </div>
                   </div>
-                  <div class="text-muted exp-meta">  
+                  <div class="text-muted exp-meta">
                     Keywords:
                     <em>Robotics, Odometry, Path Planning, RaspberryPi, Control System, Image Processing,
                       Computer Vision, Team Work, Embedded Systems.</em>
@@ -1591,501 +1913,7 @@
 
 
   <!-- ___________________________________________________________________________________________________ -->
-  <section id=projects class="home-section wg-portfolio">
-    <div class=home-section-bg>
-    </div>
-    <div class=container>
-      <div class="row justify-content-center">
-        <div class="section-heading col-12 mb-3 text-center">
-          <h1>Projects</h1>
-        </div>
-        <div class="col-12 col-lg-10">
-          <span class="d-none default-project-filter">.js-id-Self
-          </span>
-          <div class=project-toolbar>
-            <div class=project-filters>
-              <div class="btn-toolbar d-flex justify-content-center">
-                <div class="btn-group flex-wrap">
-                  <a href=# data-filter=.js-id-Self class="btn btn-primary btn-lg active">All</a>
-                  <a href=# data-filter=.js-id-deep-learning class="btn btn-primary btn-lg">Deep Learning</a>
-                  <a href=# data-filter=.js-id-computer-vision class="btn btn-primary btn-lg">Computer Vision</a>
-                  <a href=# data-filter=.js-id-robot-manipulation class="btn btn-primary btn-lg">Robot Manipulation</a>
-                  <a href=# data-filter=.js-id-autonomous-driving class="btn btn-primary btn-lg">Autonomous Driving</a>
-                  <a href=# data-filter=.js-id-slam class="btn btn-primary btn-lg">SLAM</a>
-                  <!-- <a href=# data-filter=.js-id-reinforcementlearning class="btn btn-primary btn-lg">Reinforcement Learning</a> -->
-                  <a href=# data-filter=.js-id-other class="btn btn-primary btn-lg">Other</a>
 
-                </div>
-              </div>
-            </div>
-          </div>
-
-          
-          <div class="isotope projects-container row js-layout-masonry justify-content" style="position: relative; height: 1813.44px;">
-          
-            <!-- <div class="project-card project-item isotope-item js-id-computer-vision js-id-slam js-id-Self" style="position: absolute; left: 0px; top: 0px;">
-              <div class="card">
-                
-                
-                <a href="" target="_blank" rel="noopener" class="card-image hover-overlay">
-                  <img src="/images/turtlebot3.jpg"  height=304 width=440 loading=lazy>
-                </a>
-                
-                <div class="card-text">
-                  <h4><a href="" target="_blank" rel="noopener">Turtlebot3 ROS2</a></h4>
-                  
-                  <div class="article-style">
-                    <p>Object following, path planning and navigation algorithms using ROS2 software stack on Turtlebot3 platform</p>
-                  </div>
-                  
-                </div>
-              </div>
-            </div> -->
-            <div class="project-card project-item isotope-item js-id-deep-learning js-id-robot-manipulation js-id-computer-vision js-id-Self">
-              <div class="card">
-                
-                
-                <a href="https://drive.google.com/file/d/1aszv5VBM8u0oIkkQUjhFiaIWjVR6CYDd/view?usp=sharing" target="_blank" rel="noopener" class="card-image hover-overlay">
-                  <img src="/images/policyadaptation.png" loading=lazy>
-                </a>
-                
-                <div class="card-text">
-                  <h4><a href="https://drive.google.com/file/d/1aszv5VBM8u0oIkkQUjhFiaIWjVR6CYDd/view?usp=sharing" target="_blank" rel="noopener">Zero-shot policy adaptation: Diffusion Models + LLMs</a></h4>
-                  
-                  <div class="article-style">
-                    <p>Zero-shot adaptation leveraging inference-time flexibility (diffusion models) and expressivity (LLMs)</p>
-                  </div>
-                  
-                </div>
-              </div>
-            </div>
-
-            <div class="project-card project-item isotope-item js-id-deep-learning js-id-robot-manipulation js-id-computer-vision js-id-slam js-id-Self">
-              <div class="card">
-                
-                
-                <a href="https://egomimic.github.io/" target="_blank" rel="noopener" class="card-image hover-overlay">
-                  <img src="/images/egomimic_gif.gif" loading=lazy>
-                </a>
-                
-                <div class="card-text">
-                  <h4><a href="https://egomimic.github.io/" target="_blank" rel="noopener">EgoMimic: Scaling Imitation Learning via Egocentric Video</a></h4>
-                  
-                  <div class="article-style">
-                    <p>End-to-end robot learning for generalizable bimanual robot manipulation from embodied human data</p>
-                  </div>
-                  
-                </div>
-              </div>
-            </div>
-
-
-            <div class="project-card project-item isotope-item js-id-deep-learning js-id-robot-manipulation js-id-computer-vision js-id-Self">
-              <div class="card">
-                <a href="https://ego-bridge.github.io/" target="_blank" rel="noopener" class="card-image hover-overlay">
-                  <img src="./images/egobridge-teaser.png" loading="lazy" alt="EgoBridge teaser">
-                </a>
-                <div class="card-text">
-                  <h4><a href="https://ego-bridge.github.io/" target="_blank" rel="noopener">EgoBridge</a></h4>
-                  <div class="article-style">
-                    <p>Domain adaptation that aligns human and robot data for generalizable imitation learning.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="project-card project-item isotope-item js-id-deep-learning js-id-robot-manipulation js-id-computer-vision js-id-Self">
-              <div class="card">
-                <a href="https://ego-moma.github.io/" target="_blank" rel="noopener" class="card-image hover-overlay">
-                  <img src="./images/emma-teaser.gif" loading="lazy" alt="EgoMimic-Mobile (EMMA) teaser">
-                </a>
-                <div class="card-text">
-                  <h4><a href="https://ego-moma.github.io/" target="_blank" rel="noopener">EgoMimic-Mobile (EMMA)</a></h4>
-                  <div class="article-style">
-                    <p>Mobile manipulation learned from egocentric human motion and stationary robot demonstrations.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="project-card project-item isotope-item js-id-deep-learning js-id-robot-manipulation js-id-computer-vision js-id-Self">
-              <div class="card">
-                <a href="https://egoverse.ai/" target="_blank" rel="noopener" class="card-image hover-overlay">
-                  <img src="./images/egoverse-teaser.gif" loading="lazy" alt="EgoVerse teaser">
-                </a>
-                <div class="card-text">
-                  <h4><a href="https://egoverse.ai/" target="_blank" rel="noopener">EgoVerse</a></h4>
-                  <div class="article-style">
-                    <p>A large-scale effort across academia and industry to collect egocentric human videos and study how they transfer to robots across labs, tasks, and platforms.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="project-card project-item isotope-item js-id-computer-vision js-id-slam js-id-Self">
-              <div class="card">
-                
-                
-                <a href="/projects/robocon/" target="_blank" rel="noopener" class="card-image hover-overlay">
-                  <img src="/images/robocon2019_robots.jpg" loading=lazy>
-                </a>
-                
-                <div class="card-text">
-                  <h4><a href="/projects/robocon/" target="_blank" rel="noopener">Asia-Pacific Robotics Contest 2018 & 2019</a></h4>
-                  
-                  <div class="article-style">
-                    <p>Autonomous Navigation for OmniDrive and Quadruped robots</p>
-                  </div>
-                  
-                </div>
-              </div>
-            </div>
-
-
-            <div class="project-card project-item isotope-item js-id-computer-vision js-id-deep-learning js-id-robot-manipulation js-id-Self">
-              <div class="card">
-                
-                
-                <a href="https://drive.google.com/drive/folders/1m_PwApWkAomH1qzc5sKq_tDXRgGK6g3Y?usp=sharing" target="_blank" rel="noopener" class="card-image hover-overlay">
-                  <img src="images/dlm.gif" height=304 width=440 loading=lazy>
-                </a>
-                
-                <div class="card-text">
-                  <h4><a href="https://drive.google.com/drive/folders/1m_PwApWkAomH1qzc5sKq_tDXRgGK6g3Y?usp=sharing" target="_blank" rel="noopener">Behavior Cloning and Dynamics Models for Robot Manipulation</a></h4>
-                  
-                  <div class="article-style">
-                    <p>MLP, RNN, Diffusion policy variants and learning dynamics models in Robomimic</p>
-                  </div>
-                  
-                </div>
-              </div>
-            </div>
-
-
-            <div class="project-card project-item isotope-item js-id-computer-vision js-id-deep-learning js-id-robot-manipulation js-id-Self">
-              <div class="card">
-                
-                
-                <a href="https://vlm-dfr.github.io/" target="_blank" rel="noopener" class="card-image hover-overlay">
-                  <img src="images/VLM-DFR.gif" height=304 width=440 loading=lazy>
-                </a>
-                
-                <div class="card-text">
-                  <h4><a href="https://vlm-dfr.github.io/" target="_blank" rel="noopener">Vision-Language Models for Dense Feedback Reward</a></h4>
-                  
-                  <div class="article-style">
-                    <p>VLMs for Natural Language Human Feedback</p>
-                  </div>
-                  
-                </div>
-              </div>
-            </div>
-
-
-            <div class="project-card project-item isotope-item js-id-computer-vision js-id-deep-learning js-id-Self">
-              <div class="card">
-                
-                
-                <a href="https://uvrsabi.github.io" target="_blank" rel="noopener" class="card-image hover-overlay">
-                  <img src="images/uvrsabi_project.jpg" height=304 width=440 loading=lazy>
-                </a>
-                
-                <div class="card-text">
-                  <h4><a href="https://uvrsabi.github.io" target="_blank" rel="noopener">UAV-based Assessment of Civil Structures</a></h4>
-                  
-                  <div class="article-style">
-                    <p>Automated building inspection using the aerial images captured using UAV.</p>
-                  </div>
-                  
-                </div>
-              </div>
-            </div>
-            <div class="project-card project-item isotope-item js-id-computer-vision js-id-deep-learning js-id-Self">
-              <div class="card">
-                
-                
-                <a href="/dodgedrone/" target="_blank" rel="noopener" class="card-image hover-overlay">
-                  <img src="images/obstacle.jpg" height=304 width=440 loading=lazy>
-                </a>
-                
-                <div class="card-text">
-                  <h4><a href="/dodgedrone/" target="_blank" rel="noopener">Obstacle Avoidance for UAV</a></h4>
-                  
-                  <div class="article-style">
-                    <p>Predicting an obstacle-free patch for high level control commands</p>
-                    <!-- <p>Learning optimal policies for obstacle avoidance using imitation from offline egocentric videos</p> -->
-                  </div>
-                  
-                </div>
-              </div>
-              
-            </div>
-
-            <div class="project-card project-item isotope-item js-id-computer-vision js-id-deep-learning js-id-Self">
-              <div class="card">
-                
-                
-                <a href="https://devpost.com/software/fyt-buddy"  target="_blank" rel="noopener" class="card-image hover-overlay">
-                  <img src="images/dotslash3.0.png" height=204 width=440 loading=lazy>
-                </a>
-                
-                <div class="card-text">
-                  <h4><a href="https://devpost.com/software/fyt-buddy" target="_blank" rel="noopener">Fytbuddy: A real-time gym fitness trainer</a></h4>
-                  
-                  <div class="article-style">
-                    <p>A web app-based e-trainer using a flask web server and a Deep Learning-based model for posture correction</p>
-                  </div>
-                  
-                </div>
-              </div>
-            </div>
-            <div class="project-card project-item isotope-item js-id-computer-vision js-id-deep-learning js-id-Self">
-              <div class="card">
-                
-                
-                <a href="https://github.com/Dhruv2012/Autonomous-Farm-Robot"  target="_blank" rel="noopener" class="card-image hover-overlay">
-                  <img src="images/agribot_gif.gif" height=304 width=440 loading=lazy>
-                </a>
-                
-                <div class="card-text">
-                  <h4><a href="https://github.com/Dhruv2012/Autonomous-Farm-Robot" target="_blank" rel="noopener">Autonomous Agricultural Robot</a></h4>
-                  
-                  <div class="article-style">
-                    <p> AGRIBOT to solve crop weed classification problem</p>
-                  </div>
-                  
-                </div>
-              </div>
-            </div>
-           
-            <div class="project-card project-item isotope-item js-id-other js-id-Self">
-              <div class="card">
-                
-                
-                <a href="https://github.com/Dhruv2012/Wireless-RFID" target="_blank" rel="noopener" class="card-image hover-overlay">
-                  <img src="images/rfid_gif.gif" height=304 width=440 loading=lazy>
-                </a>
-                
-                <div class="card-text">
-                  <h4><a href="https://github.com/Dhruv2012/Wireless-RFID" target="_blank" rel="noopener">RFID System</a></h4>
-                  
-                  <div class="article-style">
-                    <p>Identification system using RFID reader, LCD display and Atmel AVR microcontroller. </p>
-                  </div>
-                  
-                </div>
-              </div>
-
-            </div>
-
-            <div class="project-card project-item isotope-item js-id-deep-learning js-id-computer-vision js-id-Self">
-              <div class="card">
-                
-                
-                <a href="https://srtgan.github.io"  target="_blank" rel="noopener" class="card-image hover-overlay">
-                  <img src="images/srtgan_architecture.jpg" height=304 width=440 loading=lazy>
-                </a>
-                
-                <div class="card-text">
-                  <h4><a href="https://srtgan.github.io" target="_blank" rel="noopener">Image Super-Resolution</a></h4>
-                  
-                  <div class="article-style">
-                    <p>A triplet loss-based optimization framework for Image Super-Resolution</p>
-                  </div>
-                  
-                </div>
-              </div>
-
-            </div>
-            <div class="project-card project-item isotope-item js-id-slam js-id-autonomous-driving js-id-Self">
-              <div class="card">
-                
-                
-                <a href="https://drive.google.com/file/d/1vVOS0-THyyHfewWQaUQQg0-pW-rFG336/view?usp=sharing" target="_blank" rel="noopener" class="card-image hover-overlay">
-                  <img src="images/swaayatt_mapping.png" height=304 width=440 loading=lazy>
-                </a>
-                
-                <div class="card-text">
-                  <h4><a href="https://drive.google.com/file/d/1vVOS0-THyyHfewWQaUQQg0-pW-rFG336/view?usp=sharing" target="_blank" rel="noopener">Mapping for level-5 Autonomy</a></h4>
-                  
-                  <div class="article-style">
-                    <p> Improved point cloud registration and mapping using semantic ICP</p>
-                  </div>
-                  
-                </div>
-              </div>
-              
-            </div>
-            <div class="project-card project-item isotope-item js-id-computer-vision js-id-autonomous-driving js-id-deep-learning js-id-Self">
-              <div class="card">
-                
-                
-                <a href="https://gatedip.github.io/" target="_blank" rel="noopener" class="card-image hover-overlay">
-                  <img src="images/gdip_dark.gif" height=304 width=440 loading=lazy>
-                </a>
-                
-                <div class="card-text">
-                  <h4><a href="https://gatedip.github.io/" target="_blank" rel="noopener">Object Detection in Adverse weather setting</a></h4>
-                  
-                  <div class="article-style">
-                    <p>Gated Differentiable Image Processing (GDIP), a domain-agnostic architecture for object detection in adverse conditions.</p>
-                  </div>
-                  
-                </div>
-              </div>
-              
-            </div>
-
-
-            <div class="project-card project-item isotope-item js-id-other js-id-autonomous-driving js-id-Self">
-              <div class="card">
-                
-                
-                <a href="" target="_blank" rel="noopener" class="card-image hover-overlay">
-                  <img src="images/path_algorithms.gif" height=304 width=440 loading=lazy>
-                </a>
-                
-                <div class="card-text">
-                  <h4><a href="" target="_blank" rel="noopener">Implementation of Path Searching/Tracking algorithms</a></h4>
-                  
-                  <div class="article-style">
-                    <p>Implemented path search/track algorithms like Pure Pursuit, Djikstra, A-star etc.</p>
-                  </div>
-                  
-                </div>
-              </div>
-              
-            </div>
-
-          </div>
-          </div>
-      </div>
-
-    </div>
-
-      </section>
-  
-
-
-
-      <section id="teaching" class="home-section wg-portfolio">
-        <div class="container">
-          <div class="row">
-            <div class="col-12 col-lg-4 section-heading">
-              <h1>Teaching</h1>
-            </div>
-    
-            <div class="col-12 col-lg-8">
-              <div class="row experience">
-                <!-- <div class="col py-2"> -->
-                  <!-- <div class="card"> -->
-                    <div class="card-body">
-                      <div class="card-text">
-                        <!-- <ul> -->
-                          <div class="exp-meta" style="font-size: 1.5em;"><b>Graduate Teaching Assistant</b></div>
-                         <li>  Georgia Tech CS 3630: Intro to Perception and Robotics (undergrad-level) (Spring 2025) </li>
-                         <li> Georgia Tech CS 6476: Computer Vision (grad-level) (Fall 2024)</li>
-                         <li> Georgia Tech CS 6476: Computer Vision (undergrad-level), Georgia Tech (Spring 2024)</li>
-                         <li> Georgia Tech CS 6476: Computer Vision (grad-level), Georgia Tech (Fall 2023)</li>
-                    </div>
-  
-              
-            </div>
-             
-          </div>
-        </div>
-      </section>
-    
-
-
-
-
-
-
-
-
-      
-
-  <!-- ___________________________________________________________________________________________________ -->
-
-  <section id="achievements" class="home-section wg-portfolio">
-    <div class="container">
-      <div class="row">
-        <div class="col-12 col-lg-4 section-heading">
-          <h1>Featured</h1>
-        </div>
-
-        <div class="col-12 col-lg-8">
-          <div class="row experience">
-            <!-- <div class="col py-2"> -->
-              <!-- <div class="card"> -->
-                <div class="card-body">
-                  <div class="card-text">
-                    <ul>
-                      <li> <b>UAV-based Visual Remote Sensing for Automated Building Inspection (UVRSABI)</b>
-                        <ul>
-                          <li><b>Spotlight paper</b> presentation at the <b>CVCIE Workshop at ECCV 2022</b></li>
-                          <li>Inaugurated by <b>Central Road Research Institute</b> to deploy in Telangana, India (Sept 2022)</li>
-                        </ul>
-                      </li>
-                
-                      <li><b>AGRIBOT</b> got funded under TEQIP-III program by Govt. of India, and we also presented at the open-source ROS Agriculture community meet. <a href="https://youtu.be/ZpJ30BO_AR4" target="_blank" rel="noopener"><u>[YouTube]</u></a>
-                      </li>
-                
-                      <li>Secured 12th and 13th rank in Asia-Pacific Robot Contest - <b>RoboCon 2018 and 2019</b> respectively, among 100-plus universities. <a href="https://youtu.be/3LUQF1nshIs" target="_blank" rel="noopener">[<u>RoboCon2019 YouTube</u>]</a> <a href="https://youtu.be/zMSO-PgE44Q" target="_blank" rel="noopener">[<u>RoboCon2018 YouTube</u>]</a>
-                      </li>
-                
-                      <li><b>Best Working Model - Stirling Engine</b> at the National Science Day Celebrations, Physical Research Laboratory (PRL), India, during 12th grade.
-                      </li>
-                    </ul>
-                </div>
-
-                <!-- <div class="card-body">
-                  <h4 class="card-title exp-title text-muted mt-0 mb-1">National Robotics Contest ROBOCON 2019</h4>
-                  <h4 class="card-title exp-company text-muted my-0">
-                      Aug 2018 – June 2019
-                        <span class="middot-divider"></span>
-                        <span>IIT Delhi</span>
-                  </h4>
-                  <div class="card-text">
-                    <p>Our university team NIT Surat achieved 13th rank all over India in the final round at the National
-                      Robotics Contest held at IIT Delhi clearing 2 rounds of Design Details Document and Video
-                      Submission among over 100 teams from different universities.</p>
-                  </div>
-                </div>
-                <div class="card-body">
-                  <h4 class="card-title exp-title text-muted mt-0 mb-1">National Robotics Contest ROBOCON 2018</h4>
-                  <h4 class="card-title exp-company text-muted my-0">
-                      Aug 2017 – March 2018
-                        <span class="middot-divider"></span>
-                        <span>MIT Pune</span>
-                  </h4>
-                  <div class="card-text">
-                    <p>Our team achieved 12th rank all over India in the final round at the National
-                      Robotics Contest held at MIT Pune among over 100 teams that participated in the contest</p>
-                  </div>
-                </div>
-                <div class="card-body">
-                  <h4 class="card-title exp-title text-muted mt-0 mb-1">Best Working Model - Stirling Engine</h4>
-                  <h4 class="card-title exp-company text-muted my-0">
-                        <span>Physical Research Laboratory (PRL), Ahmedabad</span>
-                  </h4>
-                  <div class="card-text">
-                    <p>Awarded the best working model for National Science Day
-                      Celebrations at for building a Coca Cola can based Stirling Engine.
-                    </p>
-                  </div>
-                </div> -->
-              <!-- </div> -->
-            <!-- </div>
-          </div> -->
-          
-          
-        </div>
-         
-      </div>
-    </div>
-  </section>
 
   <!-- <section id="featured" class="home-section wg-portfolio">
     <div class="container">
@@ -2364,5 +2192,13 @@
   </div>
 </div>
 
+  <script>
+    const movedSections = {
+      '#teaching': '/teaching-service.html'
+    };
+    const movedPage = movedSections[window.location.hash];
+    if (movedPage) window.location.replace(movedPage);
+  </script>
+  <script src="/js/project-filters.js"></script>
 </body>
 </html>
